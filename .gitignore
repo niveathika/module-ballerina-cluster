@@ -1,11 +1,55 @@
-# generated files
+# Compiled class file
+*.class
+*.balx
+# Log file
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# macOS Files
+*.DS_Store
+
+# Package Files
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+*.deb
+
+# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+hs_err_pid*
+
+# Ignore everything in this directory
+target
+.classpath
+.settings
+.project
+*.iml
+*.iws
+*.ipr
+.m2
+.vscode/
+.cursor/
+.idea
+
+# Ignore ballerina files
 target/
 generated/
+.ballerina
+**/Config.toml
 
-# dependencies
-Dependencies.toml
+# Ignore Gradle project-specific cache directory
+.gradle
 
-# config files
-Config.toml
-# the config files used for testing, Uncomment the following line if you want to commit the test config files
-#!**/tests/Config.toml
+# Ignore Gradle build output directory
+build
+
+# Ignore Docker env file
+docker.env
